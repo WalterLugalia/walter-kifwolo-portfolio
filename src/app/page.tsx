@@ -1,6 +1,7 @@
 import { Navbar } from "@/components/layout/Navbar";
 import { Hero } from "@/components/sections/Hero";
 import { TechStrip } from "@/components/sections/TechStrip";
+import { Work } from "@/components/sections/Work";
 import { Upcoming } from "@/components/sections/Upcoming";
 
 export default function Home() {
@@ -13,7 +14,9 @@ export default function Home() {
       <main id="main">
         <Hero />
         <TechStrip />
-        <Upcoming />
+        <Upcoming ids={["about"]} />
+        <Work />
+        <Upcoming ids={["skills", "experience", "contact"]} />
       </main>
     </>
   );

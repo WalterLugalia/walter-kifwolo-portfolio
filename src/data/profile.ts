@@ -3,7 +3,7 @@ export const profile = {
   role: "Software Developer",
   location: "Nairobi, Kenya",
   summary:
-    "I'm Walter Kifwolo, a software developer in Nairobi specialising in Flutter and Dart, building cross-platform apps for Android and iOS.",
+    "I'm Walter Kifwolo, a software developer in Nairobi with 3 years of experience, specialising in Flutter and Dart and building cross-platform apps for Android and iOS.",
   // Set to false to hide the availability badge.
   openToWork: true,
   // Put your CV (without phone number) in /public, then set e.g. "/walter-kifwolo-cv.pdf".
@@ -20,5 +20,5 @@ export const navigation = [
   { id: "contact", label: "Contact" },
 ] as const;
 
-export const techStrip = ["Flutter", "Dart", "Android", "iOS"];
+export const techStrip = ["3 years experience", "Flutter", "Dart", "Android + iOS"];
 export const interests = ["Web development", "Backend development", "Go"];
