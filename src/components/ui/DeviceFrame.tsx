@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ImageIcon } from "lucide-react";
+import { AppScreen } from "./AppScreen";
 
 export function DeviceFrame({ src, alt }: { src: string | null; alt: string }) {
   return (
@@ -8,10 +8,7 @@ export function DeviceFrame({ src, alt }: { src: string | null; alt: string }) {
         {src ? (
           <Image src={src} alt={alt} fill priority sizes="300px" className="object-cover" />
         ) : (
-          <div className="flex h-full flex-col items-center justify-center gap-3 px-6 text-center font-mono text-xs text-muted">
-            <ImageIcon className="text-lime" aria-hidden />
-            Your photo or app screenshot
-          </div>
+          <AppScreen />
         )}
       </div>
     </div>

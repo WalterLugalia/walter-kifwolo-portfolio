@@ -6,7 +6,9 @@ export function ProjectPreview({ project }: { project: Project }) {
   return (
     <article className="overflow-hidden rounded-3xl border border-line bg-surface">
       <div className="border-b border-line bg-base/60 p-4 sm:p-8">
-        {project.screens.length ? (
+        {project.cover ? (
+          <Image src={project.cover.src} alt={project.cover.alt} width={project.cover.width} height={project.cover.height} sizes="(min-width: 1024px) 800px, 100vw" className="h-auto w-full rounded-2xl" />
+        ) : project.screens.length ? (
           <ul className="flex items-center justify-center gap-3 sm:gap-6">
             {project.screens.map((s, i) => (
               <li key={s.src} className={`relative aspect-[9/19] w-1/3 max-w-44 overflow-hidden rounded-2xl border border-line bg-black ${i === 1 ? "" : "sm:translate-y-3"}`}>

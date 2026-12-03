@@ -1,8 +1,13 @@
+import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
+import { About } from "@/components/sections/About";
+import { Contact } from "@/components/sections/Contact";
+import { Experience } from "@/components/sections/Experience";
 import { Hero } from "@/components/sections/Hero";
+import { Services } from "@/components/sections/Services";
+import { Skills } from "@/components/sections/Skills";
 import { TechStrip } from "@/components/sections/TechStrip";
 import { Work } from "@/components/sections/Work";
-import { Upcoming } from "@/components/sections/Upcoming";
 
 export default function Home() {
   return (
@@ -14,10 +19,14 @@ export default function Home() {
       <main id="main">
         <Hero />
         <TechStrip />
-        <Upcoming ids={["about"]} />
+        <About />
+        <Services />
         <Work />
-        <Upcoming ids={["skills", "experience", "contact"]} />
+        <Skills />
+        <Experience />
+        <Contact />
       </main>
+      <Footer />
     </>
   );
 }

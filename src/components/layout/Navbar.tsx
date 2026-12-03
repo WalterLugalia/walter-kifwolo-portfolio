@@ -32,7 +32,7 @@ export function Navbar() {
     <header className="sticky top-0 z-50 border-b border-line bg-base/85 backdrop-blur-md">
       <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-5 sm:px-8">
         <a href="#top" aria-label={`${profile.name}, back to top`} className="text-2xl font-extrabold tracking-tighter">
-          W<span className="text-lime">K</span>
+          W<span className="text-lime">L</span>
         </a>
         <nav aria-label="Main" className="hidden lg:flex">
           {navigation.map(({ id, label }) => (

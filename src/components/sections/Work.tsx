@@ -10,8 +10,8 @@ export function Work() {
 
   return (
     <section id="work" className="mx-auto max-w-7xl px-5 py-24 sm:px-8">
-      <p className="font-mono text-xs uppercase tracking-[0.2em] text-lime">02 / Work</p>
-      <h2 className="mt-3 text-4xl font-extrabold tracking-tight sm:text-5xl">Selected <em className="text-lime">projects.</em></h2>
+      <p className="font-mono text-xs uppercase tracking-[0.2em] text-lime">03</p>
+      <h2 className="mt-3 text-4xl font-extrabold tracking-tight sm:text-5xl"><em className="text-lime">Projects</em></h2>
 
       <div className="mt-12 hidden gap-8 lg:grid lg:grid-cols-12">
         <ul className="self-start lg:sticky lg:top-24 lg:col-span-4">
